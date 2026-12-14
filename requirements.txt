@@ -1,0 +1,6 @@
+# SpendSense uses the Python 3.11+ standard library only (tested on Python 3.14).
+# No third-party PyPI packages are required.
+#
+# External runtime dependencies (only needed for live multimodal creative clearance):
+# - Local Ollama (or OpenAI-compatible vision endpoint) with a VLM such as qwen3-vl:4b-instruct
+# - ffmpeg and ffprobe on PATH (or via SPENDSENSE_FFMPEG_BIN / SPENDSENSE_FFPROBE_BIN)

@@ -1,0 +1,41 @@
+# Supplied challenge data, media, and generated outputs
+/dataset/
+media/
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.zip
+
+# Logs, agent traces, and evaluation reports
+/log.txt
+agent-trace/
+agent-traces/
+traces/
+trace_exports/
+rollout-*.jsonl
+*.jsonl
+code/reviewed_media.json
+code/evaluation/evaluation.md
+code/evaluation/usage_report.md
+
+# Environment, secrets, and keys
+.env
+.env.*
+!.env.example
+!.env.template
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
